@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GlobalTrust Bank | Online Banking</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Security Alert Bar -->
+    <div class="security-alert">
+      <i class="fas fa-shield-alt"></i> Always verify you're on
+      www.globaltrustbank.com before entering credentials
+    </div>
+
+    <!-- Main Navigation -->
+    <nav class="main-nav">
+      <div class="nav-container">
+        <div class="logo">
+          <i class="fas fa-university"></i>
+          <span>GlobalTrust Bank</span>
+        </div>
+        <div class="nav-links">
+          <a href="#"><i class="fas fa-home"></i> Home</a>
+          <a href="#accounts"><i class="fas fa-wallet"></i> Accounts</a>
+          <a href="#transfer"><i class="fas fa-exchange-alt"></i> Transfers</a>
+          <a href="#payments"><i class="fas fa-credit-card"></i> Payments</a>
+          <a href="#support"><i class="fas fa-headset"></i> Support</a>
+          <button class="btn-logout">
+            <i class="fas fa-sign-out-alt"></i> Logout
+          </button>
+        </div>
+        <div class="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </div>
+      </div>
+    </nav>
+
+    <!-- User Dashboard -->
+    <header class="user-header">
+      <div class="user-info">
+        <div class="user-greeting">
+          <h1>Welcome back, <span id="username">Alex Johnson</span></h1>
+          <p>
+            Last login: Today at <span id="last-login">14:32</span> from
+            <span id="login-location">New York, NY</span>
+          </p>
+        </div>
+        <div class="user-actions">
+          <button class="btn-alert"><i class="fas fa-bell"></i> Alerts</button>
+          <button class="btn-settings">
+            <i class="fas fa-cog"></i> Settings
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="banking-container">
+      <!-- Accounts Summary -->
+      <section class="accounts-summary" id="accounts">
+        <h2><i class="fas fa-wallet"></i> Your Accounts</h2>
+        <div class="account-cards">
+          <div class="account-card primary">
+            <div class="account-header">
+              <h3>Premium Checking</h3>
+              <span class="account-number">•••• 4512</span>
+            </div>
+            <div class="account-balance">
+              <p>Available Balance</p>
+              <h4>$12,458.92</h4>
+            </div>
+            <div class="account-actions">
+              <button class="btn-account">
+                <i class="fas fa-eye"></i> Details
+              </button>
+              <button class="btn-account">
+                <i class="fas fa-exchange-alt"></i> Transfer
+              </button>
+            </div>
+          </div>
+
+          <div class="account-card savings">
+            <div class="account-header">
+              <h3>High-Yield Savings</h3>
+              <span class="account-number">•••• 7829</span>
+            </div>
+            <div class="account-balance">
+              <p>Available Balance</p>
+              <h4>$28,750.00</h4>
+            </div>
+            <div class="account-actions">
+              <button class="btn-account">
+                <i class="fas fa-eye"></i> Details
+              </button>
+              <button class="btn-account">
+                <i class="fas fa-exchange-alt"></i> Transfer
+              </button>
+            </div>
+          </div>
+
+          <div class="account-card credit">
+            <div class="account-header">
+              <h3>Platinum Credit Card</h3>
+              <span class="account-number">•••• 3094</span>
+            </div>
+            <div class="account-balance">
+              <p>Current Balance</p>
+              <h4>$1,245.00</h4>
+            </div>
+            <div class="account-actions">
+              <button class="btn-account">
+                <i class="fas fa-eye"></i> Details
+              </button>
+              <button class="btn-account">
+                <i class="fas fa-credit-card"></i> Pay
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick Actions -->
+      <section class="quick-actions">
+        <h2><i class="fas fa-bolt"></i> Quick Actions</h2>
+        <div class="action-buttons">
+          <button class="action-btn">
+            <i class="fas fa-exchange-alt"></i>
+            <span>Transfer Money</span>
+          </button>
+          <button class="action-btn">
+            <i class="fas fa-mobile-alt"></i>
+            <span>Mobile Deposit</span>
+          </button>
+          <button class="action-btn">
+            <i class="fas fa-credit-card"></i>
+            <span>Pay Bills</span>
+          </button>
+          <button class="action-btn">
+            <i class="fas fa-piggy-bank"></i>
+            <span>Open New Account</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Recent Transactions -->
+      <section class="recent-transactions">
+        <div class="section-header">
+          <h2><i class="fas fa-list"></i> Recent Transactions</h2>
+          <a href="#" class="view-all">View All</a>
+        </div>
+        <div class="transactions-table">
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Description</th>
+                <th>Amount</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Jun 15</td>
+                <td>Amazon Online Purchase</td>
+                <td class="debit">-$89.99</td>
+                <td><span class="status completed">Completed</span></td>
+              </tr>
+              <tr>
+                <td>Jun 14</td>
+                <td>Direct Deposit - Salary</td>
+                <td class="credit">+$4,250.00</td>
+                <td><span class="status completed">Completed</span></td>
+              </tr>
+              <tr>
+                <td>Jun 12</td>
+                <td>Electric Bill Payment</td>
+                <td class="debit">-$125.75</td>
+                <td><span class="status completed">Completed</span></td>
+              </tr>
+              <tr>
+                <td>Jun 10</td>
+                <td>Transfer to Savings</td>
+                <td class="debit">-$500.00</td>
+                <td><span class="status completed">Completed</span></td>
+              </tr>
+              <tr>
+                <td>Jun 8</td>
+                <td>Starbucks Coffee</td>
+                <td class="debit">-$5.75</td>
+                <td><span class="status pending">Pending</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Transfer Money Section -->
+      <section class="transfer-section" id="transfer">
+        <h2><i class="fas fa-exchange-alt"></i> Transfer Money</h2>
+        <div class="transfer-container">
+          <form id="transferForm">
+            <div class="form-group">
+              <label for="fromAccount">From Account</label>
+              <select id="fromAccount" required>
+                <option value="">Select Account</option>
+                <option value="checking">
+                  Premium Checking •••• 4512 ($12,458.92)
+                </option>
+                <option value="savings">
+                  High-Yield Savings •••• 7829 ($28,750.00)
+                </option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="toAccount">To Account</label>
+              <select id="toAccount" required>
+                <option value="">Select Account</option>
+                <option value="savings">High-Yield Savings •••• 7829</option>
+                <option value="checking">Premium Checking •••• 4512</option>
+                <option value="external">External Transfer</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="amount">Amount</label>
+              <div class="input-with-symbol">
+                <span>$</span>
+                <input
+                  type="number"
+                  id="amount"
+                  min="0.01"
+                  step="0.01"
+                  placeholder="0.00"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="transferDate">Transfer Date</label>
+              <select id="transferDate" required>
+                <option value="now">Now (Instant Transfer)</option>
+                <option value="future">Future Date</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="memo">Memo (Optional)</label>
+              <input type="text" id="memo" placeholder="e.g. Rent payment" />
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">Transfer Money</button>
+              <button type="reset" class="btn-secondary">Cancel</button>
+            </div>
+          </form>
+
+          <div class="transfer-security">
+            <div class="security-notice">
+              <i class="fas fa-lock"></i>
+              <h3>Secure Transfers</h3>
+              <p>
+                All transactions are protected with 256-bit encryption and
+                multi-factor authentication.
+              </p>
+            </div>
+            <div class="transfer-limits">
+              <h4>Transfer Limits</h4>
+              <ul>
+                <li><strong>Per transaction:</strong> $25,000</li>
+                <li><strong>Daily limit:</strong> $50,000</li>
+                <li><strong>Monthly limit:</strong> $250,000</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bank-footer">
+      <div class="footer-container">
+        <div class="footer-section">
+          <h4>GlobalTrust Bank</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+
+            <li><a href="#">Investor Relations</a></li>
+            <li><a href="#">Newsroom</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Customer Service</h4>
+          <ul>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Schedule Appointment</a></li>
+            <li><a href="#">Branch/ATM Locator</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Security & Legal</h4>
+          <ul>
+            <li><a href="#">Security Center</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Regulatory Disclosures</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Connect With Us</h4>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+          <div class="app-download">
+            <p>Download our mobile app</p>
+            <div class="app-buttons">
+              <a href="#"
+                ><img
+                  src="https://via.placeholder.com/120x40?text=App+Store"
+                  alt="App Store"
+              /></a>
+              <a href="#"
+                ><img
+                  src="https://via.placeholder.com/120x40?text=Google+Play"
+                  alt="Google Play"
+              /></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 GlobalTrust Bank. Member FDIC. Equal Housing Lender.</p>
+        <p>
+          All deposit accounts through GlobalTrust Bank are FDIC insured up to
+          $250,000 per depositor.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Security Modal -->
+    <div class="modal" id="securityModal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <div class="modal-header">
+          <i class="fas fa-shield-alt"></i>
+          <h3>Security Verification</h3>
+        </div>
+        <div class="modal-body">
+          <p>
+            For your security, please verify your identity to complete this
+            transaction.
+          </p>
+
+          <div class="verification-method">
+            <div class="method-option active">
+              <i class="fas fa-mobile-alt"></i>
+              <span>Text Message</span>
+            </div>
+            <div class="method-option">
+              <i class="fas fa-phone"></i>
+              <span>Phone Call</span>
+            </div>
+            <div class="method-option">
+              <i class="fas fa-envelope"></i>
+              <span>Email</span>
+            </div>
+          </div>
+
+          <div class="verification-code">
+            <p>We sent a 6-digit code to your phone ending in ••••1234</p>
+            <div class="code-inputs">
+              <input type="text" maxlength="1" pattern="[0-9]" />
+              <input type="text" maxlength="1" pattern="[0-9]" />
+              <input type="text" maxlength="1" pattern="[0-9]" />
+              <input type="text" maxlength="1" pattern="[0-9]" />
+              <input type="text" maxlength="1" pattern="[0-9]" />
+              <input type="text" maxlength="1" pattern="[0-9]" />
+            </div>
+            <button class="btn-resend">Resend Code</button>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn-secondary">Cancel</button>
+          <button class="btn-primary">Verify & Continue</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
